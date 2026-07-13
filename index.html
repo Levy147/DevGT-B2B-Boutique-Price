@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevGT - Panel de Precios y Ventas</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h2 class="logo">DevGT</h2>
+      <span class="logo-sub">Panel de Ventas</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="#precios" class="nav-link active" onclick="showSection('precios', this)">
+        <span class="nav-icon">$</span>
+        Precios
+      </a>
+      <a href="#mensajes" class="nav-link" onclick="showSection('mensajes', this)">
+        <span class="nav-icon">#</span>
+        Mensajes WhatsApp
+      </a>
+      <a href="#prospectos" class="nav-link" onclick="showSection('prospectos', this)">
+        <span class="nav-icon">*</span>
+        Prospectos
+      </a>
+      <a href="#propuesta" class="nav-link" onclick="showSection('propuesta', this)">
+        <span class="nav-icon">!</span>
+        Propuesta
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <p>DevGT &copy; 2026</p>
+    </div>
+  </aside>
+
+  <!-- Mobile Toggle -->
+  <button class="menu-toggle" id="menuToggle" onclick="toggleSidebar()">=</button>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- === SECCION: PRECIOS === -->
+    <section class="section" id="precios">
+      <div class="section-header">
+        <h1>Paquetes para Boutiques</h1>
+        <p>Soluciones web profesionales para tu negocio de moda</p>
+      </div>
+
+      <!-- Oferta Banner - ELIMINADO por peticion del usuario -->
+      <div class="offer-banner" style="display:none;">
+        <div class="offer-badge">LANZAMIENTO</div>
+        <p><strong>Descuento Q500 en setup + primer mes gratis</strong> - Valido hasta el viernes</p>
+      </div>
+
+      <!-- Pricing Cards -->
+      <div class="pricing-grid">
+
+        <!-- Esencial -->
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Esencial</h3>
+            <div class="price">
+              <span class="price-setup">Q2,500</span>
+              <span class="price-label">setup</span>
+            </div>
+            <div class="price-monthly">
+              <span class="price-amount">Q250</span>
+              <span class="price-period">/mes</span>
+            </div>
+          </div>
+          <ul class="features-list">
+            <li class="included">Tienda online profesional</li>
+            <li class="included">Hasta 50 vestidos en catalogo</li>
+            <li class="included">Reservas por WhatsApp en todos</li>
+            <li class="included">Hosting incluido</li>
+            <li class="included">2 cambios mensuales de fotos/texto</li>
+            <li class="excluded">Panel de administracion</li>
+            <li class="excluded">Dominio propio (.com)</li>
+            <li class="excluded">Multi-usuario</li>
+          </ul>
+          <a href="https://wa.me/50258570841?text=Hola%20DevGT%2C%20quiero%20el%20paquete%20Esencial" class="btn-pricing" target="_blank">Contactar</a>
+        </div>
+
+        <!-- Profesional -->
+        <div class="pricing-card featured">
+          <div class="pricing-badge">MAS POPULAR</div>
+          <div class="pricing-header">
+            <h3>Profesional</h3>
+            <div class="price">
+              <span class="price-setup">Q3,000</span>
+              <span class="price-label">setup</span>
+            </div>
+            <div class="price-monthly">
+              <span class="price-amount">Q400</span>
+              <span class="price-period">/mes</span>
+            </div>
+          </div>
+          <ul class="features-list">
+            <li class="included">Todo lo del Esencial</li>
+            <li class="included">Hasta 100 vestidos en catalogo</li>
+            <li class="included">Reservas por WhatsApp en todos</li>
+            <li class="included">Panel de administracion</li>
+            <li class="included">Dominio propio (.com) 1er ano</li>
+            <li class="included">2 cambios mensuales</li>
+            <li class="included">Soporte por WhatsApp 24h</li>
+            <li class="excluded">Multi-usuario</li>
+          </ul>
+          <a href="https://wa.me/50258570841?text=Hola%20DevGT%2C%20quiero%20el%20paquete%20Profesional" class="btn-pricing featured" target="_blank">Contactar</a>
+        </div>
+
+        <!-- Premium -->
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Premium</h3>
+            <div class="price">
+              <span class="price-setup">Q4,000</span>
+              <span class="price-label">setup</span>
+            </div>
+            <div class="price-monthly">
+              <span class="price-amount">Q600</span>
+              <span class="price-period">/mes</span>
+            </div>
+          </div>
+          <ul class="features-list">
+            <li class="included">Todo lo del Profesional</li>
+            <li class="included">Vestidos ilimitados</li>
+            <li class="included">Reservas por WhatsApp en todos</li>
+            <li class="included">Multi-usuario (varias vendedoras)</li>
+            <li class="included">Analytics de visitas</li>
+            <li class="included">Soporte prioritario</li>
+            <li class="included">2 cambios mensuales</li>
+            <li class="included">Capacitacion inicial</li>
+          </ul>
+          <a href="https://wa.me/50258570841?text=Hola%20DevGT%2C%20quiero%20el%20paquete%20Premium" class="btn-pricing" target="_blank">Contactar</a>
+        </div>
+
+      </div>
+
+      <!-- Tabla Comparativa Completa -->
+      <div class="comparison-table-wrapper">
+        <h2>Comparacion Completa de Paquetes</h2>
+        <p class="table-subtitle">Todo lo que incluye cada plan, sin sorpresas</p>
+
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Caracteristica</th>
+              <th>Esencial</th>
+              <th class="highlight">Profesional</th>
+              <th>Premium</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- PRECIOS -->
+            <tr class="table-section-row"><td colspan="4">Precios</td></tr>
+            <tr>
+              <td>Costo de activacion (setup)</td>
+              <td>Q2,500</td>
+              <td class="highlight">Q3,000</td>
+              <td>Q4,000</td>
+            </tr>
+            <tr>
+              <td>Mensualidad</td>
+              <td>Q250</td>
+              <td class="highlight">Q400</td>
+              <td>Q600</td>
+            </tr>
+
+            <!-- CATALOGO -->
+            <tr class="table-section-row"><td colspan="4">Catalogo de Productos</td></tr>
+            <!-- Todos tienen -->
+            <tr>
+              <td>Vestidos en catalogo</td>
+              <td>Hasta 50</td>
+              <td class="highlight">Hasta 100</td>
+              <td>Ilimitado</td>
+            </tr>
+            <tr>
+              <td>Fotos por vestido</td>
+              <td>1</td>
+              <td class="highlight">3</td>
+              <td>10</td>
+            </tr>
+            <tr>
+              <td>Descripcion del vestido</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Precio visible</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Filtros por categoria</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Busqueda de vestidos</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <!-- Profesional y Premium -->
+            <tr>
+              <td>Disponibilidad (colores/tallas)</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Filtros por talla</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Filtros por color</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Filtros por precio</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Filtros por disponibilidad</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+
+            <!-- FUNCIONALIDADES -->
+            <tr class="table-section-row"><td colspan="4">Funcionalidades</td></tr>
+            <!-- Todos tienen -->
+            <tr>
+              <td>Sistema de reservas</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Formulario de contacto</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Slider de destacados</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Seccion "Como funciona"</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Favoritos (corazon)</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>SEO basico (titulo, descripcion)</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Diseno responsive (movil)</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <!-- Profesional y Premium -->
+            <tr>
+              <td>Panel de administracion</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Agregar/editar vestidos desde admin</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <!-- Solo Premium -->
+            <tr>
+              <td>Boton WhatsApp por cada vestido</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="cross">No</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Multi-usuario (varias vendedoras)</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="cross">No</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Analytics de visitas</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="cross">No</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+
+            <!-- HOSTING Y DOMINIO -->
+            <tr class="table-section-row"><td colspan="4">Hosting y Dominio</td></tr>
+            <!-- Todos tienen -->
+            <tr>
+              <td>Hosting incluido</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Subdominio de DevGT</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Certificado SSL (https)</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <tr>
+              <td>Carga rapida</td>
+              <td><span class="check">Si</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+            <!-- Profesional y Premium -->
+            <tr>
+              <td>Dominio personalizado (.com)</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="check">Si</span> (1er ano)</td>
+              <td><span class="check">Si</span></td>
+            </tr>
+
+            <!-- SOPORTE Y MANTENIMIENTO -->
+            <tr class="table-section-row"><td colspan="4">Soporte y Mantenimiento</td></tr>
+            <!-- Todos tienen -->
+            <tr>
+              <td>Cambios de fotos/texto al mes</td>
+              <td>2</td>
+              <td class="highlight">2</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>Tiempo de respuesta</td>
+              <td>48-72h</td>
+              <td class="highlight">24h</td>
+              <td>12h</td>
+            </tr>
+            <tr>
+              <td>Canal de soporte</td>
+              <td>Email</td>
+              <td class="highlight">WhatsApp</td>
+              <td>WhatsApp + Llamada</td>
+            </tr>
+            <tr>
+              <td>Soporte tecnico (arreglos)</td>
+              <td>Basico</td>
+              <td class="highlight">Completo</td>
+              <td>Prioritario</td>
+            </tr>
+            <tr>
+              <td>Capacitacion inicial</td>
+              <td>Video basico</td>
+              <td class="highlight">Llamada30min</td>
+              <td>Llamada1h + seguimiento</td>
+            </tr>
+            <!-- Profesional y Premium -->
+            <tr>
+              <td>Actualizaciones de diseno</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight">1 al ano</td>
+              <td>2 al ano</td>
+            </tr>
+
+            <!-- IDEAL PARA -->
+            <tr class="table-section-row"><td colspan="4">Ideal para</td></tr>
+            <tr>
+              <td>Tamano del catalogo</td>
+              <td>Pequeno (hasta50)</td>
+              <td class="highlight">Mediano (hasta100)</td>
+              <td>Grande (100+)</td>
+            </tr>
+            <tr>
+              <td>Equipo de trabajo</td>
+              <td>1 persona</td>
+              <td class="highlight">1-2 personas</td>
+              <td>3+ personas</td>
+            </tr>
+            <tr>
+              <td>Nivel tecnico</td>
+              <td>Basico</td>
+              <td class="highlight">Intermedio</td>
+              <td>Avanzado</td>
+            </tr>
+            <tr>
+              <td>Presupuesto mensual</td>
+              <td>Q250</td>
+              <td class="highlight">Q400</td>
+              <td>Q600</td>
+            </tr>
+            <tr>
+              <td>Necesita admin panel</td>
+              <td><span class="cross">No</span></td>
+              <td class="highlight"><span class="check">Si</span></td>
+              <td><span class="check">Si</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+    </section>
+
+    <!-- === SECCION: MENSAJES WHATSAPP === -->
+    <section class="section hidden" id="mensajes">
+      <div class="section-header">
+        <h1>Mensajes WhatsApp</h1>
+        <p>Templates listos para copiar y enviar a cada boutique</p>
+      </div>
+
+      <!-- Mensaje 1: Primer contacto -->
+      <div class="message-card">
+        <div class="message-header">
+          <h3>1. Primer Contacto (Personalizado)</h3>
+          <button class="btn-copy" onclick="copyMessage('msg1')">Copiar</button>
+        </div>
+        <textarea id="msg1" class="message-textarea" rows="6">Hola [NOMBRE], soy de DevGT. Vi tu tienda en Instagram y me encanto tu catalogo de vestidos. Hicimos una plataforma de tiendas online para boutiques y me gustaria mostrarte como se veria la tuya. 
+
+Te dejo un ejemplo: [LINK_DEMO]
+
+Si te interesa, con gusto te cuento mas. Saludos!</textarea>
+        <div class="message-note">* Personaliza [NOMBRE] y [LINK_DEMO] antes de enviar</div>
+      </div>
+
+      <!-- Mensaje 2: Seguimiento -->
+      <div class="message-card">
+        <div class="message-header">
+          <h3>2. Seguimiento (3 dias despues)</h3>
+          <button class="btn-copy" onclick="copyMessage('msg2')">Copiar</button>
+        </div>
+        <textarea id="msg2" class="message-textarea" rows="6">Hola [NOMBRE], como estas? Te escribi hace unos dias sobre una tienda online para tu boutique. 
+
+Vi que tus clientas te escriben por DM para preguntar por precios y disponibilidad. Con una tienda online pueden reservar directo desde su celular, sin que tengas que responder uno por uno.
+
+¿Te gustaria que te muestre como funcionaria para [NOMBRE_BOUTIQUE]?</textarea>
+        <div class="message-note">* Personaliza antes de enviar</div>
+      </div>
+
+      <!-- Mensaje 3: Cierre -->
+      <div class="message-card">
+        <div class="message-header">
+          <h3>3. Propuesta con Precios</h3>
+          <button class="btn-copy" onclick="copyMessage('msg3')">Copiar</button>
+        </div>
+        <textarea id="msg3" class="message-textarea" rows="8">Hola [NOMBRE], te comparto los detalles de lo que ofrecemos:
+
+PAQUETE PROFESIONAL - Ideal para tu boutique:
+- Tienda online con hasta 100 vestidos
+- Reservas por WhatsApp incluidas
+- Panel para que administres tu catalogo
+- Dominio propio (.com)
+- Soporte por WhatsApp
+
+Setup: Q3,000
+Mensual: Q400
+
+Si te interesa, podemos empezar esta semana. Que te parece?</textarea>
+        <div class="message-note">* Ajusta precios segun el paquete que recomiendes</div>
+      </div>
+
+      <!-- Mensaje 4: Oferta urgencia -->
+      <div class="message-card">
+        <div class="message-header">
+          <h3>4. Oferta de Urgencia (Viernes)</h3>
+          <button class="btn-copy" onclick="copyMessage('msg4')">Copiar</button>
+        </div>
+        <textarea id="msg4" class="message-textarea" rows="6">Hola [NOMBRE], buen dia! Te escribio de DevGT hace unos dias.
+
+Queria avisarte que tenemos disponibilidad para empezar tu tienda online esta semana. Setup desde Q2,500 y mensualidad desde Q250.
+
+Si te animas, podemos tener tu catalogo digital listo antes del lunes. Asi empiezas la semana con todo.
+
+¿Que dices? Nos ponemos manos a la obra?</textarea>
+        <div class="message-note">* Enviar solo el jueves o viernes</div>
+      </div>
+    </section>
+
+    <!-- === SECCION: PROSPECTOS === -->
+    <section class="section hidden" id="prospectos">
+      <div class="section-header">
+        <h1>Prospectos</h1>
+        <p>Lista de boutiques objetivo con estado de contacto</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="prospects-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Negocio</th>
+              <th>Telefono</th>
+              <th>Instagram</th>
+              <th>Seguidores</th>
+              <th>Estado</th>
+              <th>Notas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><strong>mujerbonitagt</strong></td>
+              <td>2255-9533</td>
+              <td><a href="https://www.instagram.com/mujerbonitagt" target="_blank">@mujerbonitagt</a></td>
+              <td>31.7k</td>
+              <td><span class="status pending">Pendiente</span></td>
+              <td>Alquiler de vestidos</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><strong>House of GirsmEs</strong></td>
+              <td>3675-2892</td>
+              <td><a href="https://www.tiktok.com/@girsmes" target="_blank">@girsmes</a></td>
+              <td>34.5k</td>
+              <td><span class="status pending">Pendiente</span></td>
+              <td>Tienda de vestidos, TikTok</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><strong>Bangie</strong></td>
+              <td>3343-6004</td>
+              <td><a href="https://www.instagram.com/bangie.gt" target="_blank">@bangie.gt</a></td>
+              <td>46.3k</td>
+              <td><span class="status pending">Pendiente</span></td>
+              <td>Tienda de ropa, catalogo virtual sin web</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><strong>cordova.gt</strong></td>
+              <td>2473-8158</td>
+              <td><a href="https://www.instagram.com/cordova.gt" target="_blank">@cordova.gt</a></td>
+              <td>38.6k</td>
+              <td><span class="status pending">Pendiente</span></td>
+              <td>Novia, XV, fiesta, caballero</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Resumen -->
+      <div class="prospects-summary">
+        <div class="summary-card">
+          <span class="summary-number">4</span>
+          <span class="summary-label">Prospectos Totales</span>
+        </div>
+        <div class="summary-card">
+          <span class="summary-number">0</span>
+          <span class="summary-label">Contactados</span>
+        </div>
+        <div class="summary-card">
+          <span class="summary-number">0</span>
+          <span class="summary-label">En Negociacion</span>
+        </div>
+        <div class="summary-card">
+          <span class="summary-number">0</span>
+          <span class="summary-label">Cerrados</span>
+        </div>
+      </div>
+
+      <!-- Ingresos Proyectados -->
+      <div class="projections">
+        <h2>Ingresos Proyectados</h2>
+        <div class="projection-grid">
+          <div class="projection-card">
+            <h4>Caso Conservador</h4>
+            <p>1 paquete Esencial</p>
+            <div class="projection-amount">Q2,750</div>
+            <p class="projection-detail">Q2,500 setup + Q250 mes 1</p>
+          </div>
+          <div class="projection-card">
+            <h4>Caso Realista</h4>
+            <p>1 Prof + 1 Esencial</p>
+            <div class="projection-amount">Q5,650</div>
+            <p class="projection-detail">Q5,500 setup + Q650 mes 1</p>
+          </div>
+          <div class="projection-card featured">
+            <h4>Caso Optimista</h4>
+            <p>2 Prof + 1 Premium</p>
+            <div class="projection-amount">Q10,000</div>
+            <p class="projection-detail">Q10,000 setup + Q1,400 mes 1</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- === SECCION: PROPUESTA === -->
+    <section class="section hidden" id="propuesta">
+      <div class="section-header">
+        <h1>Propuesta Comercial</h1>
+        <p>Resumen para enviar a los prospectos</p>
+      </div>
+
+      <!-- Demo Links -->
+      <div class="proposal-card">
+        <h3>Demos Personalizadas</h3>
+        <p>Links de las demos listas para enviar a cada boutique:</p>
+        <div class="demo-links">
+          <div class="demo-link-item">
+            <span class="demo-name">mujerbonitagt</span>
+            <a href="#" class="btn-demo" target="_blank">Ver Demo</a>
+            <button class="btn-copy-link" onclick="copyLink(this)">Copiar Link</button>
+          </div>
+          <div class="demo-link-item">
+            <span class="demo-name">House of GirsmEs</span>
+            <a href="#" class="btn-demo" target="_blank">Ver Demo</a>
+            <button class="btn-copy-link" onclick="copyLink(this)">Copiar Link</button>
+          </div>
+          <div class="demo-link-item">
+            <span class="demo-name">Bangie</span>
+            <a href="#" class="btn-demo" target="_blank">Ver Demo</a>
+            <button class="btn-copy-link" onclick="copyLink(this)">Copiar Link</button>
+          </div>
+          <div class="demo-link-item">
+            <span class="demo-name">cordova.gt</span>
+            <a href="#" class="btn-demo" target="_blank">Ver Demo</a>
+            <button class="btn-copy-link" onclick="copyLink(this)">Copiar Link</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Propuesta Resumen -->
+      <div class="proposal-card">
+        <h3>Resumen de Propuesta</h3>
+        <div class="proposal-content">
+          <div class="proposal-section">
+            <h4>¿Que ofrecemos?</h4>
+            <ul>
+              <li>Tienda online profesional con diseno personalizado</li>
+              <li>Catalogo de vestidos con fotos, precios y detalles</li>
+              <li>Boton de WhatsApp para contacto directo</li>
+              <li>Sistema de reservas automaticas (paquete Profesional+)</li>
+              <li>Panel de administracion para gestionar el catalogo</li>
+              <li>Hosting incluido y soporte continuo</li>
+            </ul>
+          </div>
+          <div class="proposal-section">
+            <h4>¿Por que DevGT?</h4>
+            <ul>
+              <li>Tenemos un portfolio funcional (Nicol Dress Rental)</li>
+              <li>Entrega en 48-72 horas habiles</li>
+              <li>Sin contratos largos - mes a mes</li>
+              <li>Soporte real por WhatsApp</li>
+              <li>Precios accesibles para boutique en Guatemala</li>
+            </ul>
+          </div>
+          <div class="proposal-section">
+            <h4>Precios</h4>
+            <ul>
+              <li><strong>Setup desde Q2,500</strong></li>
+              <li><strong>Mensualidad desde Q250/mes</strong></li>
+              <li>Sin costos ocultos</li>
+              <li>Hosting incluido en todos los paquetes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="proposal-cta">
+        <h3>¿Listo para empezar?</h3>
+        <p>Envianos un mensaje y comenzamos tu tienda online hoy</p>
+        <a href="https://wa.me/50258570841?text=Hola%20DevGT%2C%20quiero%20mi%20tienda%20online" class="btn-cta" target="_blank">
+          Contactar por WhatsApp
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    function showSection(sectionId, link) {
+      // Hide all sections
+      document.querySelectorAll('.section').forEach(s => s.classList.add('hidden'));
+      // Show target section
+      document.getElementById(sectionId).classList.remove('hidden');
+      // Update active link
+      document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+      link.classList.add('active');
+      // Close sidebar on mobile
+      document.getElementById('sidebar').classList.remove('open');
+    }
+
+    function toggleSidebar() {
+      document.getElementById('sidebar').classList.toggle('open');
+    }
+
+    function copyMessage(textareaId) {
+      const textarea = document.getElementById(textareaId);
+      textarea.select();
+      document.execCommand('copy');
+      const btn = textarea.parentElement.querySelector('.btn-copy');
+      btn.textContent = 'Copiado!';
+      setTimeout(() => btn.textContent = 'Copiar', 2000);
+    }
+
+    function copyLink(btn) {
+      const link = btn.parentElement.querySelector('.btn-demo').href;
+      navigator.clipboard.writeText(link);
+      btn.textContent = 'Copiado!';
+      setTimeout(() => btn.textContent = 'Copiar Link', 2000);
+    }
+  </script>
+
+</body>
+</html>
