@@ -529,6 +529,54 @@ a:hover {
   font-style: italic;
 }
 
+.msg-tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.msg-tab {
+  background: var(--marino);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.msg-tab:hover {
+  border-color: var(--aqua);
+  color: var(--text-primary);
+}
+
+.msg-tab.active {
+  background: var(--aqua);
+  color: #fff;
+  border-color: var(--aqua);
+}
+
+.msg-content {
+  display: none;
+}
+
+.msg-content.active {
+  display: block;
+}
+
+.msg-content .btn-copy {
+  margin-top: 10px;
+}
+
+.message-step {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--aqua);
+  font-weight: 500;
+}
+
 /* --- Prospects Table --- */
 .table-wrapper {
   background: var(--bg-card);

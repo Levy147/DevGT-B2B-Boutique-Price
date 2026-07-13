@@ -410,74 +410,224 @@
     <section class="section hidden" id="mensajes">
       <div class="section-header">
         <h1>Mensajes WhatsApp</h1>
-        <p>Templates listos para copiar y enviar a cada boutique</p>
+        <p>Flujo de ventas: Primer contacto, demo, reunion, propuesta y cierre</p>
       </div>
 
-      <!-- Mensaje 1: Primer contacto -->
+      <!-- PASO 1: Primer Contacto -->
       <div class="message-card">
         <div class="message-header">
-          <h3>1. Primer Contacto (Personalizado)</h3>
-          <button class="btn-copy" onclick="copyMessage('msg1')">Copiar</button>
+          <h3>1. Primer Contacto</h3>
+          <div class="msg-tabs">
+            <button class="msg-tab active" onclick="switchTab(this, 'p1a')">Casual</button>
+            <button class="msg-tab" onclick="switchTab(this, 'p1b')">Profesional</button>
+            <button class="msg-tab" onclick="switchTab(this, 'p1c')">Directo</button>
+          </div>
         </div>
-        <textarea id="msg1" class="message-textarea" rows="6">Hola [NOMBRE], soy de DevGT. Vi tu tienda en Instagram y me encanto tu catalogo de vestidos. Hicimos una plataforma de tiendas online para boutiques y me gustaria mostrarte como se veria la tuya. 
+        <div id="p1a" class="msg-content active">
+          <textarea class="message-textarea" rows="5">Hola [NOMBRE]! Vi tu tienda en Instagram y me encanto como muestras tus vestidos. Somos el equipo de DevGT y hacemos tiendas online para boutiques como la tuya.
 
-Te dejo un ejemplo: [LINK_DEMO]
+Me encantaria mostrarte como se veria la tuya. Si te interesa, me avisas y te paso un ejemplo personalizado 😊</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Tono casual, ideal para boutiques jovenes</div>
+        </div>
+        <div id="p1b" class="msg-content">
+          <textarea class="message-textarea" rows="5">Hola [NOMBRE], soy del equipo de DevGT. Vi tu perfil en Instagram y me parecen muy bonitas tus publicaciones de vestidos.
 
-Si te interesa, con gusto te cuento mas. Saludos!</textarea>
-        <div class="message-note">* Personaliza [NOMBRE] y [LINK_DEMO] antes de enviar</div>
+Desarrollamos tiendas online profesionales para boutiques. Me gustaria mostrarte como se veria la tuya, sin compromiso. Si te interesa, con gusto te paso un ejemplo.</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Tono profesional, funciona para la mayoria</div>
+        </div>
+        <div id="p1c" class="msg-content">
+          <textarea class="message-textarea" rows="5">Hola [NOMBRE], soy de DevGT. Hacemos tiendas online para boutiques en Guatemala.
+
+Vi tu perfil en Instagram y me gustaria mostrarte como quedaria la tuya. Si te interesa, me avisas y te comparto un ejemplo personalizado. Saludos.</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Tono directo, va al punto sin rodeos</div>
+        </div>
+        <div class="message-step">Paso 1 de 5 - Enviar primero, esperar respuesta</div>
       </div>
 
-      <!-- Mensaje 2: Seguimiento -->
+      <!-- PASO 2: Enviar Demo -->
       <div class="message-card">
         <div class="message-header">
-          <h3>2. Seguimiento (3 dias despues)</h3>
-          <button class="btn-copy" onclick="copyMessage('msg2')">Copiar</button>
+          <h3>2. Enviar Demo</h3>
+          <div class="msg-tabs">
+            <button class="msg-tab active" onclick="switchTab(this, 'p2a')">Despues del primer contacto</button>
+            <button class="msg-tab" onclick="switchTab(this, 'p2b')">Despues de reunion</button>
+          </div>
         </div>
-        <textarea id="msg2" class="message-textarea" rows="6">Hola [NOMBRE], como estas? Te escribi hace unos dias sobre una tienda online para tu boutique. 
+        <div id="p2a" class="msg-content active">
+          <textarea class="message-textarea" rows="5">Hola [NOMBRE], como te comentaba, aqui te dejo un ejemplo de como se veria tu tienda online: [LINK_DEMO]
 
-Vi que tus clientas te escriben por DM para preguntar por precios y disponibilidad. Con una tienda online pueden reservar directo desde su celular, sin que tengas que responder uno por uno.
+Es una demo personalizada con el estilo de tu boutique. Si te gusta, podemos agendar una llamada rapida de 15 minutos para explicarte como funciona todo.</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Manda la demo + ofrece reunion</div>
+        </div>
+        <div id="p2b" class="msg-content">
+          <textarea class="message-textarea" rows="4">Hola [NOMBRE], aqui te dejo la demo que te mencione: [LINK_DEMO]
 
-¿Te gustaria que te muestre como funcionaria para [NOMBRE_BOUTIQUE]?</textarea>
-        <div class="message-note">* Personaliza antes de enviar</div>
+Puedes revisarla con calma. Si tienes alguna pregunta, me avisas y la resolvemos.</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Para cuando ya tuvieron la reunion</div>
+        </div>
+        <div class="message-step">Paso 2 de 5 - Mostrar el producto</div>
       </div>
 
-      <!-- Mensaje 3: Cierre -->
+      <!-- PASO 3: Agendar Reunion -->
       <div class="message-card">
         <div class="message-header">
-          <h3>3. Propuesta con Precios</h3>
-          <button class="btn-copy" onclick="copyMessage('msg3')">Copiar</button>
+          <h3>3. Agendar Reunion Virtual</h3>
+          <div class="msg-tabs">
+            <button class="msg-tab active" onclick="switchTab(this, 'p3a')">Proponer horarios</button>
+            <button class="msg-tab" onclick="switchTab(this, 'p3b')">Flexible</button>
+          </div>
         </div>
-        <textarea id="msg3" class="message-textarea" rows="8">Hola [NOMBRE], te comparto los detalles de lo que ofrecemos:
+        <div id="p3a" class="msg-content active">
+          <textarea class="message-textarea" rows="5">Hola [NOMBRE], me alegra que te interese. Para explicarte como funciona te propongo una llamada virtual de 15-20 minutos.
 
-PAQUETE PROFESIONAL - Ideal para tu boutique:
+Tengo disponibilidad:
+- Martes a las 10:00 am
+- Miercoles a las 3:00 pm
+- Jueves a las 11:00 am
+
+Cual te queda mejor?</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Ofrece 3 opciones concretas</div>
+        </div>
+        <div id="p3b" class="msg-content">
+          <textarea class="message-textarea" rows="4">Hola [NOMBRE], perfecto. Podemos hacer una llamada virtual rapida de 15-20 minutos donde te muestro como funciona todo en vivo.
+
+Que dia y hora te quedan bien? Yo me adapto a tu horario.</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Si prefieres ser mas flexible</div>
+        </div>
+        <div class="message-step">Paso 3 de 5 - Conectar en vivo</div>
+      </div>
+
+      <!-- PASO 4: Propuesta con Precios -->
+      <div class="message-card">
+        <div class="message-header">
+          <h3>4. Propuesta con Precios</h3>
+          <div class="msg-tabs">
+            <button class="msg-tab active" onclick="switchTab(this, 'p4a')">Analisis de necesidades</button>
+            <button class="msg-tab" onclick="switchTab(this, 'p4b')">Paquete Esencial</button>
+            <button class="msg-tab" onclick="switchTab(this, 'p4c')">Paquete Profesional</button>
+            <button class="msg-tab" onclick="switchTab(this, 'p4d')">Paquete Premium</button>
+          </div>
+        </div>
+        <div id="p4a" class="msg-content active">
+          <textarea class="message-textarea" rows="6">Hola [NOMBRE], gracias por la reunion. Analizando tus necesidades, te recomiendo el paquete que mejor se ajusta a lo que buscas.
+
+El proceso seria:
+1. Me das un anticipo del 20% para iniciar
+2. En 3-4 dias te muestro como queda tu pagina
+3. Si te gusta, completas el pago y la desplegamos
+4. Tu primera mensualidad se cobra 30 dias despues de que este en linea
+
+Te parece bien?</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Despues de la reunion, antes de mandar precios</div>
+        </div>
+        <div id="p4b" class="msg-content">
+          <textarea class="message-textarea" rows="7">Hola [NOMBRE], te comparto la propuesta:
+
+PAQUETE ESENCIAL - Para empezar tu presencia online:
+- Tienda online con hasta 35 vestidos
+- 3 cambios de fotos/texto al mes
+- Tu tienda siempre en linea
+- Soporte en linea
+
+COSTOS:
+- Activacion: Q2,500 (20% anticipo = Q500 para iniciar)
+- Restante: Q2,000 antes de desplegar
+- Mensual: Q250 (primera cobranza 30 dias despues de上线)
+
+Empezamos?</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Paquete basico, catalogo simple</div>
+        </div>
+        <div id="p4c" class="msg-content">
+          <textarea class="message-textarea" rows="8">Hola [NOMBRE], te comparto la propuesta:
+
+PAQUETE PROFESIONAL (el mas elegido):
 - Tienda online con hasta 50 vestidos
-- Reservas por WhatsApp incluidas
-- Desde tu celular puedes agregar y editar vestidos
-- Dominio propio (.com)
-- Soporte por WhatsApp
+- Sistema de reservas por WhatsApp
+- Panel de administracion
+- 5 cambios de fotos/texto al mes
+- Marca personalizada (logo, colores)
+- Dominio propio (.com) 1er ano
+- Soporte por WhatsApp 24h
 
-Activacion: Q3,000
-Mensual: Q400
+COSTOS:
+- Activacion: Q3,000 (20% anticipo = Q600 para iniciar)
+- Restante: Q2,400 antes de desplegar
+- Mensual: Q400 (primera cobranza 30 dias despues de上线)
 
-Si te interesa, podemos empezar esta semana. Que te parece?</textarea>
-        <div class="message-note">* Ajusta precios segun el paquete que recomiendes</div>
+Empezamos?</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Paquete recomendado para la mayoria</div>
+        </div>
+        <div id="p4d" class="msg-content">
+          <textarea class="message-textarea" rows="9">Hola [NOMBRE], te comparto la propuesta:
+
+PAQUETE PREMIUM - Todo incluido:
+- Vestidos ilimitados
+- Todo lo del Profesional
+- 10 cambios de fotos/texto al mes
+- Sistema de QR por vestido
+- Gestion de lavanderia y danos
+- Control de inventario en linea
+- Favoritos con inicio de sesion
+- Reportes de ventas y reservas
+- Marca personalizada
+- Soporte prioritario 12h
+
+COSTOS:
+- Activacion: Q4,000 (20% anticipo = Q800 para iniciar)
+- Restante: Q3,200 antes de desplegar
+- Mensual: Q600 (primera cobranza 30 dias despues de上线)
+
+Empezamos?</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Paquete completo con todo</div>
+        </div>
+        <div class="message-step">Paso 4 de 5 - Analisis + propuesta</div>
       </div>
 
-      <!-- Mensaje 4: Oferta urgencia -->
+      <!-- PASO 5: Cerrar Negocio -->
       <div class="message-card">
         <div class="message-header">
-          <h3>4. Oferta de Urgencia (Viernes)</h3>
-          <button class="btn-copy" onclick="copyMessage('msg4')">Copiar</button>
+          <h3>5. Cerrar Negocio</h3>
+          <div class="msg-tabs">
+            <button class="msg-tab active" onclick="switchTab(this, 'p5a')">Confirmar inicio</button>
+            <button class="msg-tab" onclick="switchTab(this, 'p5b')">Cobrar anticipo</button>
+          </div>
         </div>
-        <textarea id="msg4" class="message-textarea" rows="6">Hola [NOMBRE], buen dia! Te escribio de DevGT hace unos dias.
+        <div id="p5a" class="msg-content active">
+          <textarea class="message-textarea" rows="5">Hola [NOMBRE], perfecto! Ya podemos arrancar.
 
-Queria avisarte que tenemos disponibilidad para empezar tu tienda online esta semana. Activacion desde Q2,500 y mensualidad desde Q250.
+Lo que sigue:
+1. Me confirmas el paquete que elegiste
+2. Me envias el anticipo del 20%
+3. En 3-4 dias te muestro como queda tu pagina
+4. Si te gusta, completas el pago y la ponemos en linea
 
-Si te animas, podemos tener tu catalogo digital listo antes del lunes. Asi empiezas la semana con todo.
+Empezamos?</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Resumen del flujo para el cliente</div>
+        </div>
+        <div id="p5b" class="msg-content">
+          <textarea class="message-textarea" rows="4">Hola [NOMBRE], para arrancar con tu tienda necesito el anticipo del 20%.
 
-¿Que dices? Nos ponemos manos a la obra?</textarea>
-        <div class="message-note">* Enviar solo el jueves o viernes</div>
+Puedes enviarme el pago por [METODO DE PAGO] y me avisas cuando lo hagas. En cuanto lo confirmes, empiezo aarmar tu pagina.
+
+Cualquier duda, me dices.</textarea>
+          <button class="btn-copy" onclick="copyText(this)">Copiar</button>
+          <div class="message-note">* Para cobrar el anticipo</div>
+        </div>
+        <div class="message-step">Paso 5 de 5 - Listo para empezar</div>
       </div>
+
     </section>
 
     <!-- === SECCION: PROSPECTOS === -->
@@ -648,12 +798,13 @@ Si te animas, podemos tener tu catalogo digital listo antes del lunes. Asi empie
             </ul>
           </div>
           <div class="proposal-section">
-            <h4>Precios</h4>
+            <h4>¿Como funciona el pago?</h4>
             <ul>
-              <li><strong>Activacion desde Q2,500</strong></li>
-              <li><strong>Mensualidad desde Q250/mes</strong></li>
-              <li>Sin costos ocultos</li>
-              <li>Tu tienda siempre en linea, sin costo extra</li>
+              <li><strong>20% anticipo</strong> para iniciar</li>
+              <li>Preview en 3-4 dias para que veas como queda</li>
+              <li><strong>80% restante</strong> antes de desplegar</li>
+              <li>Primera mensualidad 30 dias despues de上线</li>
+              <li>Sin contratos largos - mes a mes</li>
             </ul>
           </div>
         </div>
@@ -673,14 +824,10 @@ Si te animas, podemos tener tu catalogo digital listo antes del lunes. Asi empie
 
   <script>
     function showSection(sectionId, link) {
-      // Hide all sections
       document.querySelectorAll('.section').forEach(s => s.classList.add('hidden'));
-      // Show target section
       document.getElementById(sectionId).classList.remove('hidden');
-      // Update active link
       document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
       link.classList.add('active');
-      // Close sidebar on mobile
       document.getElementById('sidebar').classList.remove('open');
     }
 
@@ -688,17 +835,24 @@ Si te animas, podemos tener tu catalogo digital listo antes del lunes. Asi empie
       document.getElementById('sidebar').classList.toggle('open');
     }
 
-    function copyMessage(textareaId) {
-      const textarea = document.getElementById(textareaId);
+    function switchTab(btn, contentId) {
+      var card = btn.closest('.message-card');
+      card.querySelectorAll('.msg-tab').forEach(t => t.classList.remove('active'));
+      card.querySelectorAll('.msg-content').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(contentId).classList.add('active');
+    }
+
+    function copyText(btn) {
+      var textarea = btn.parentElement.querySelector('.message-textarea');
       textarea.select();
       document.execCommand('copy');
-      const btn = textarea.parentElement.querySelector('.btn-copy');
       btn.textContent = 'Copiado!';
       setTimeout(() => btn.textContent = 'Copiar', 2000);
     }
 
     function copyLink(btn) {
-      const link = btn.parentElement.querySelector('.btn-demo').href;
+      var link = btn.parentElement.querySelector('.btn-demo').href;
       navigator.clipboard.writeText(link);
       btn.textContent = 'Copiado!';
       setTimeout(() => btn.textContent = 'Copiar Link', 2000);
