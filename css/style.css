@@ -347,6 +347,40 @@ a:hover {
   transition: all 0.2s ease;
 }
 
+/* --- QR Included --- */
+.qr-included {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.qr-item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--marino);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.qr-icon {
+  width: 28px;
+  height: 28px;
+  background: var(--aqua);
+  color: #fff;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.65rem;
+  flex-shrink: 0;
+}
+
 .btn-pricing:hover {
   border-color: var(--aqua);
   color: var(--aqua-light);
